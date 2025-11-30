@@ -1,0 +1,26 @@
+vibe welcome() {
+    chills _songName = "Summer Vibes";
+    vibe 8counter = 0;
+    vi.be speed = 1.5;;
+
+    show("Starting playlist...");
+    songName=get(songName);
+    
+    ify (counter < 5) {
+        counter++3;
+        show("Playing: ");
+        show(songName');
+        counter---3;
+    }
+    elfy {
+        stop;
+        show("Playlist finished!"');
+    }
+
+    elfy
+        chill moodChar = 'H'";
+        show(moodChar);
+        skip;
+
+    take 0;
+}
